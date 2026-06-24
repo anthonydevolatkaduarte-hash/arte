@@ -1,0 +1,297 @@
+isite-futebol/
+│
+├── index.html
+├── style.css
+└── script.js (opcional)
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futebol News</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>⚽ Futebol News</h1>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Notícias</a>
+      <a href="#">Times</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>As últimas notícias do futebol mundial</h2>
+    <p>Fique por dentro dos jogos, resultados e transferências</p>
+  </section>
+
+  <section class="news">
+    <h2>📰 Notícias recentes</h2>
+
+    <div class="card">
+      <h3>Final do campeonato emocionante</h3>
+      <p>O jogo terminou em 3x2 com virada no último minuto.</p>
+    </div>
+
+    <div class="card">
+      <h3>Grande contratação do ano</h3>
+      <p>Clube anuncia novo craque para a temporada.</p>
+    </div>
+  </section>
+
+  <section class="table-section">
+    <h2>🏆 Tabela de Times</h2>
+
+    <table>
+      <tr>
+        <th>Time</th>
+        <th>Pontos</th>
+      </tr>
+      <tr>
+        <td>Time A</td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>Time B</td>
+        <td>27</td>
+      </tr>
+    </table>
+  </section>
+
+  <footer>
+    <p>© 2026 Futebol News - Todos os direitos reservados</p>
+  </footer>
+
+</<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futebol Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>⚽ Futebol Hub</h1>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Ao Vivo</a>
+    <a href="#">Notícias</a>
+    <a href="#">Tabela</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Futebol atualizado em tempo real</h2>
+  <p>Placar, notícias e estatísticas em um só lugar</p>
+</section>
+
+<section class="live">
+  <h2>🔴 Jogos ao vivo</h2>
+  <div id="live-matches">Carregando jogos...</div>
+</section>
+
+<section class="news">
+  <h2>📰 Últimas notícias</h2>
+
+  <div class="card">
+    <h3>Transferência bombástica</h3>
+    <p>Grande jogador muda de clube na janela de transferências.</p>
+  </div>
+
+  <div class="card">
+    <h3>Final emocionante</h3>
+    <p>Jogo termina com virada nos acréscimos.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Futebol Hub</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+const liveMatches = [
+  { home: "Flamengo", away: "Palmeiras", score: "2 - 1" },
+  { home: "Real Madrid", away: "Barcelona", score: "1 - 1" }
+];
+
+function loadMatches() {
+  const container = document.getElementById("live-matches");
+
+  container.innerHTML = liveMatches.map(match => `
+    <div class="card">
+      <h3>${match.home} vs ${match.away}</h3>
+      <p>Placar: ${match.score}</p>
+    </div>
+  `).join("");
+}
+
+loadMatches();
+<section class="teams">
+  <h2>🏆 Times em destaque</h2>
+
+  <div class="team-grid">
+
+    <div class="team-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Flamengo_braz_logo.svg" />
+      <h3>Flamengo</h3>
+    </div>
+
+    <div class="team-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Palmeiras_logo.svg" />
+      <h3>Palmeiras</h3>
+    </div>
+
+    <div class="team-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Corinthians_logo.svg" />
+      <h3>Corinthians</h3>
+    </div>
+
+    <div class="team-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Sao_Paulo_FC_logo.svg" />
+      <h3>São Paulo</h3>
+    </div>
+
+  </div>
+</section>
+  <div class="team-card">
+    <img src="${team.img}" />
+    <h3>${team.name}</h3>
+  </div>
+`).join("");
+<div class="player-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="CR7">
+      <h3>Cristiano Ronaldo (CR7)</h3>
+      <p>Velocidade, finalização e mentalidade vencedora.</p>
+    </div>
+
+    <div class="player-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Leo_Messi_%28cropped%29.jpg" alt="Messi">
+      <h3>Lionel Messi</h3>
+      <p>Drible, visão de jogo e genialidade única.</p>
+    </div>
+
+    <div class="player-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Neymar_Jr_2018.jpg" alt="Neymar">
+      <h3>Neymar Jr</h3>
+      <p>Habilidade, criatividade e jogadas mágicas.</p>
+    </div>
+
+  </div>
+</section>
+🎨 2. CSS para deixar estilo “site esportivo profissional”
+
+Cola no style.css:
+
+.stars {
+  padding: 40px;
+  text-align: center;
+}
+
+.player-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.player-card {
+  background: #1e293b;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.player-card:hover {
+  transform: scale(1.05);
+}
+
+.player-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.player-card h3 {
+  margin: 10px 0 5px;
+}
+
+.player-card p {
+  padding: 0 10px 15px;
+  color: #cbd5e1;
+}
+🧠 3. Versão mais “inteligente” com JavaScript (opcional)
+
+Se quiser deixar mais profissional ainda:
+
+const players = [
+  {
+    name: "Cristiano Ronaldo (CR7)",
+    img: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
+    desc: "Velocidade, finalização e mentalidade vencedora."
+  },
+  {
+    name: "Lionel Messi",
+    img: "https://upload.wikimedia.org/wikipedia/commons/8/89/Leo_Messi_%28cropped%29.jpg",
+    desc: "Drible, visão de jogo e genialidade única."
+  },
+  {
+    name: "Neymar Jr",
+    img: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Neymar_Jr_2018.jpg",
+    desc: "Habilidade, criatividade e jogadas mágicas."
+  }
+];
+
+const container = document.querySelector(".player-grid");
+
+container.innerHTML = players.map(p => `
+  <div class="player-card">
+    <img src="${p.img}">
+    <h3>${p.name}</h3>
+    <p>${p.desc}</p>
+  </div>
+`).join("");
+🌍 4. Como deixar seu site “atualizado de verdade”
+
+Se você quiser evolução REAL:
+
+⚽ Dados automáticos:
+jogos ao vivo
+gols
+tabela do Brasileirão
+Champions League
+
+Você pode usar APIs como:
+
+API-Football
+Football-Data.org
+🚀 5. Ideias para seu site virar nível ESPN
+
+Se quiser evoluir ainda mais:
+
+🔥 você pode adicionar:
+placar ao vivo 🔴
+notícias automáticas 📰
+página de cada jogador
+ranking de melhores jogadores
+vídeos dos gols
+modo escuro 🌙
+login de usuários
+👉 Se quiser próximo passo, me fala:
+“quero site estilo ESPN”
+“quero placar ao vivo funcionando”onst container = document.querySelector(".player-grid");
+
+container.innerHTML = players.map(p => `
+  <div class="player-card">
+    <img src="${p.img}">
+    <h3>${p.name}</h3>
+    <p>${p.desc}</p>
+  </div>
